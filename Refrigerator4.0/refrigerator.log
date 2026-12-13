@@ -1,0 +1,20 @@
+2026-12-13 23:24:37 | INFO     | refrigerator.main | === Запуск приложения «Холодильник» ===
+2026-12-13 23:24:37 | INFO     | refrigerator.refrigerator | Холодильник инициализирован: полок=3, температура=4°C
+2026-12-13 23:24:37 | INFO     | refrigerator.refrigerator | Дверь открыта
+2026-12-13 23:24:37 | INFO     | refrigerator.refrigerator | [put] milk → Отсек для овощей
+2026-12-13 23:24:37 | INFO     | refrigerator.refrigerator | [put] meat → Морозильная камера
+2026-12-13 23:24:37 | INFO     | refrigerator.refrigerator | [put] carrot → Отсек для овощей
+2026-12-13 23:24:37 | INFO     | refrigerator.refrigerator | Дверь закрыта
+2026-12-13 23:24:37 | INFO     | refrigerator.refrigerator | [temp] 3°C
+2026-12-13 23:24:37 | WARNING  | refrigerator.refrigerator | Полка 'Морозильная камера' вне диапазона (-25..-15°C), сейчас 3°C
+2026-12-13 23:24:37 | INFO     | refrigerator.refrigerator | [temp] 2°C
+2026-12-13 23:24:37 | WARNING  | refrigerator.refrigerator | Полка 'Морозильная камера' вне диапазона (-25..-15°C), сейчас 2°C
+2026-12-13 23:24:37 | INFO     | refrigerator.refrigerator | [temp] 1°C
+2026-12-13 23:24:37 | WARNING  | refrigerator.refrigerator | Полка 'Морозильная камера' вне диапазона (-25..-15°C), сейчас 1°C
+2026-12-13 23:24:37 | WARNING  | refrigerator.refrigerator | Полка 'Отсек для овощей' вне диапазона (2..8°C), сейчас 1°C
+2026-12-13 23:24:37 | WARNING  | refrigerator.refrigerator | Полка 'Основная полка' вне диапазона (2..6°C), сейчас 1°C
+2026-12-13 23:24:37 | INFO     | refrigerator.refrigerator | Дверь открыта
+2026-12-13 23:24:37 | INFO     | refrigerator.refrigerator | [take] milk ← Отсек для овощей
+2026-12-13 23:24:37 | INFO     | refrigerator.refrigerator | Дверь закрыта
+2026-12-13 23:24:37 | INFO     | refrigerator.main | Достали: milk
+2026-12-13 23:24:37 | INFO     | refrigerator.main | === Завершение работы приложения ===
